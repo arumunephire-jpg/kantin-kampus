@@ -6,10 +6,8 @@ def hitung_diskon(total):
     else:
         return 0
 
-
 def total_bayar(total, diskon):
     return total - diskon
-
 
 if __name__ == "__main__":
     print(hitung_diskon(60000))
